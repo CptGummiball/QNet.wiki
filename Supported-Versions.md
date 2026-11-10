@@ -1,7 +1,7 @@
 # Supported Versions
 
 There is **one file per Minecraft version and loader**. The file name says which:
-`qnet-<version>+mc<minecraft>-<loader>.jar`, for example `qnet-0.1.0+mc26.2-fabric.jar`. There is no file that claims an
+`qnet-<version>+mc<minecraft>-<loader>.jar`, for example `qnet-1.0.0+mc26.2-fabric.jar`. There is no file that claims an
 open range of versions.
 
 ## Which file do I need?

@@ -4,10 +4,6 @@ Industrial tech from the first dynamo to dimensional rifts: build animated multi
 from fission to fusion and mine virtual dimensions with rift gates. Recipes adapt to other mods' materials. QNet runs on
 **Fabric** and **NeoForge** and needs **[Pipster](https://github.com/CptGummiball/Pipster)** for its cables and pipes.
 
-> **Beta:** QNet 0.1.0 is the first public release. Please keep world backups and
-> [report](https://github.com/CptGummiball/QNet/issues/new/choose) anything odd with your Minecraft version, loader and
-> `logs/latest.log`.
-
 ## Start here
 
 * [Getting Started](Getting-Started): the first machines, power and your first plant
