@@ -12,7 +12,25 @@ QNet.
 3. Load the world. Every chunk converts the first time it is read; nothing else is needed.
 
 Worlds of **QuantaVolt 1.0.0** and **QuantaWorks 0.1.0** are supported (the released versions). The conversion was tested
-with real worlds made with those releases, and automated tests check it on every supported Minecraft version.
+with real worlds made with those releases, and automated tests check it on every supported Minecraft version. A world
+from an older QuantaVolt beta: load it once with QuantaVolt 1.0.0 before you switch.
+
+## If QNet is not out for your Minecraft version
+
+QuantaVolt and QuantaWorks exist for more Minecraft versions than QNet. QNet supports **1.21.1, 26.1.2, 26.2 and 26.3**;
+**1.21.11** follows later as a separate release ([Supported Versions](Supported-Versions)). QuantaVolt and QuantaWorks
+stay available for every version they support, but get no more updates.
+
+To move such a world to QNet:
+
+1. Make a backup of the world.
+2. With QuantaVolt and QuantaWorks still installed, move the world to a Minecraft version that QNet supports and load it
+   once. Both mods exist for every QNet version. Minecraft worlds only move to newer versions: from 1.21.2 to 1.21.10
+   that is 26.1.2 or newer (or 1.21.11 once QNet is out for it), from 26.1 and 26.1.1 it is 26.1.2 or newer.
+3. Then switch to QNet as described above.
+
+Need QNet for another version? Open a
+[version request](https://github.com/CptGummiball/QNet/issues/new?template=version_request.yml).
 
 ## What converts
 
