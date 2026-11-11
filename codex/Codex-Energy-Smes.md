@@ -85,10 +85,10 @@ Parts in this step: Cryostat Casing (A) ×35
 - **Capacity** = coils × `volt.smesCoilCapacity` (default 50000000, allowed 1000–100000000000).
 - **Rate** in each direction = converters × 250,000 E per tick, only while superconducting.
 - **Temperatures** (kelvin): the coils start at 290 K, run at 4.5 K, warn from 7 K and stop being superconducting at 9 K.
-- **Cryocoolers:** each draws 400 E per tick from the store. While the coils are not superconducting, the store takes in only what the coolers need each tick.
+- **Cryocoolers:** each draws 400 E per tick from the store. While the coils are not superconducting, the store takes in only what the coolers need each tick. All coolers together need their number × 400 E per tick: the Energy Input Hatches must deliver that much, so check their tier (a Tier 2 hatch takes 8,000 E per tick). With less power the coolers cannot hold the coils, and they stay warm.
 - **Helium charge:** the coils need 200 mB of helium per coil in the tank. Without the full charge the coolers get no colder than 20 K, and the store never becomes superconducting.
 - **Boil-off:** below 10 K every coil boils off 0.01 mB of helium per tick. Keep topping up the tank.
-- **Heat load:** the cryostat leaks heat into every coil, and fast transfers add to it (up to twice as much at full rate in both directions). Enough coolers keep the coils cold even under full load.
+- **Heat load:** the cryostat leaks heat into every coil, and fast transfers add to it (up to twice as much at full rate in both directions). Enough coolers keep the coils cold even under full load. Rule of thumb: one cryocooler for every three coils at rest, twice as many for transfers at full rate in both directions. With too few, the coils stop well above the critical temperature.
 - The helium tank holds 64,000 mB, or the charge of all coils plus a quarter if that is more.
 
 > [!TIP]
@@ -118,6 +118,9 @@ A quench starts when the coils are at 9 K or warmer while energy is stored: the 
 |---|---|
 | Warm (coolers off) | Warmer than 20 K with the coolers off. |
 | Cooling down | The coolers work; not yet superconducting. |
+| Too little cooler power | The coolers get less energy than they need and cannot bring the coils down. Use Energy Input Hatches of a higher tier, or more of them. |
+| Too few cryocoolers | Even at full power the coolers cannot beat the heat load of the coils. Build more cryocoolers. |
+| At 20 K: helium charge missing | The coolers hold 20 K; colder needs the full helium charge in the tank. |
 | Superconducting | Ready: the store moves energy. |
 | Warning: coils warming up | Between 7 K and 9 K; fix the cooling now. |
 | QUENCH: energy being dumped | A protected quench is running. |
