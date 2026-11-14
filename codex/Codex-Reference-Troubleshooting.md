@@ -70,7 +70,7 @@ The server has switched this block off (section `features.` of the configuration
 - Hold the Build Projector in your hand (main or off hand) and stay within 64 blocks of the controller.
 - Switch the projection on with the **I/O** button in its window.
 - A formed plant has no projection: the projection ends as soon as the plant forms.
-- The Warehouse has no plan, and the Rift structures use the Rift Build Projector.
+- The Warehouse has no plan.
 
 ## "No access: …"
 

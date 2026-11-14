@@ -23,7 +23,7 @@ In the codex, the **Projector** button of a plant's 3D view starts the same proj
 
 Sneak and right-click the controller with the projector to switch the projection off ("Projection switched off"). Used anywhere else, the projector reminds you how it works.
 
-Every plant of the Energy, Processing and Storage areas has a plan, except the Warehouse. The Rift structures have their own <img src="images/items/rift_projector.png" width="20" alt=""> **Rift Build Projector**. On a controller without a plan the projector opens the controller's normal window.
+Every plant has a plan, except the Warehouse; the Rift structures too (the gate at the server's size, see [Building the Complex](Codex-Rift-Building)). On a controller without a plan the projector opens the controller's normal window.
 
 ## The window
 

@@ -72,7 +72,7 @@ The four logic racks of the Coordinate Computation Array. It also goes into the 
 
 ## Sensor Lens
 
-The four lenses of the observatory's turntable. It also goes into the Rift Build Projector, the map table and its lenses.
+The four lenses of the observatory's turntable. It also goes into the map table and its lenses.
 
 | | | | | |
 |---|---|---|---|---|

@@ -1,8 +1,8 @@
-# <img src="images/items/rift_projector.png" width="32" alt=""> Building the Complex
+# <img src="images/items/build_projector.png" width="32" alt=""> Building the Complex
 
-<p align="center"><img src="images/items/rift_projector.png" width="96" alt=""></p>
+<p align="center"><img src="images/items/build_projector.png" width="96" alt=""></p>
 
-The seven Rift structures follow fixed shapes. Only the gate ring can be built in other sizes, and only through the server setting `rift.structure.gateDiameter` (default 21, allowed 21–31). This page explains what all structures have in common and how the Rift Build Projector helps you build them. The single structures have their own pages with their exact layout.
+The seven Rift structures follow fixed shapes. Only the gate ring can be built in other sizes, and only through the server setting `rift.structure.gateDiameter` (default 21, allowed 21–31). This page explains what all structures have in common and how the Build Projector helps you build them. The single structures have their own pages with their exact layout.
 
 ## Common rules
 
@@ -33,35 +33,24 @@ Right-click a controller (other than the gate) to see its state in the chat:
 
 The gate controller opens the [Rift console](Codex-Rift-Console) instead, once the gate is formed; before that it shows the same messages.
 
-## The Rift Build Projector
+## Building with the Build Projector
 
-The QNet <img src="images/items/build_projector.png" width="20" alt=""> **Build Projector** does not work on Rift controllers. The Rift has its own block for that:
+The Rift structures use the same <img src="images/items/build_projector.png" width="20" alt=""> **Build Projector** as every other plant:
 
-1. Place the Rift Build Projector exactly where the controller will stand, the same way you would place the controller (its front faces you).
-2. It projects the [Rift Gate](Codex-Rift-Rift-Gate) first. Use it to switch to the next structure: gate, Power Injection Array, Stabilization Tower, Coordinate Computation Array, Dimensional Observatory, Extraction Array, Matter Receiving Facility, then the gate again. Sneak-use switches the hologram off and on.
-3. Build along the hologram: small glowing cubes, coloured by part, show missing blocks; red cubes show a wrong block or a block where the structure needs air.
-4. Every use reports the progress in the chat:
+1. Place the controller first: its front faces you, the structure extends behind it.
+2. Right-click the controller with the Build Projector. The projector screen opens with the structure's plan. The gate's size is the server setting `rift.structure.gateDiameter` (default 21, allowed 21–31); it cannot be chosen in the screen.
+3. Switch the projection on. Players holding a Build Projector see every missing block as a small floating copy of the right block and every block in the way as a red box. Show all layers or one layer at a time; the screen lists what is still missing.
+4. Sneak and right-click the controller with the projector to switch the projection off.
 
-| Message | Meaning |
-|---|---|
-| Projecting … (gate ring …). Use: next structure, sneak-use: hologram off. | The structure shown and the gate diameter of the server. |
-| Missing: … blocks (…). | How many blocks are missing, by part. Port slots count as casing. |
-| … blocks are wrong or stand where the structure needs air (red in the hologram). | Remove or replace them. |
-| … positions are not loaded. | Part of the outline lies in unloaded chunks. |
-| All blocks are in place. Replace the projector with the controller. | Done: break the projector and place the controller in its spot. |
-| Projection of … switched off. | Sneak-use switched the hologram off. |
+Without the projector in hand, the controller shows its status messages as before.
 
-The hologram is visible from up to 96 blocks away.
-
-| | | | | |
-|---|---|---|---|---|
-| <img src="images/items/dimensional_glass.png" width="32" alt=""> | <img src="images/items/sensor_lens.png" width="32" alt=""> | <img src="images/items/dimensional_glass.png" width="32" alt=""> |  |
-| <img src="images/items/dimensional_casing.png" width="32" alt=""> | Eye of Ender | <img src="images/items/dimensional_casing.png" width="32" alt=""> | → <img src="images/items/rift_projector.png" width="32" alt=""> Rift Build Projector |
-| <img src="images/items/dimensional_casing.png" width="32" alt=""> | <img src="images/items/dimensional_casing.png" width="32" alt=""> | <img src="images/items/dimensional_casing.png" width="32" alt=""> |  |
+> [!NOTE]
+> **The old Rift Build Projector**
+> Earlier versions had a block of its own for this. It cannot be crafted any more. A placed one still works and gives a Build Projector when you break it.
 
 > [!TIP]
-> **One projector for all seven**
-> Keep the projector and move it from site to site. Plan the whole complex first: the gate in the middle, the six other kinds (four towers) around it, every outline apart from the others and every controller within the link range of the gate.
+> **Plan the whole complex first**
+> The gate in the middle, the six other kinds (four towers) around it, every outline apart from the others and every controller within the link range of the gate.
 
 > [!WARNING]
 > **Changing the gate size**

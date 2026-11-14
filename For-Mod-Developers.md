@@ -42,8 +42,10 @@ Every recipe type, material form and the values of the machines are in the [Code
 | `api` | `QNetApi` (registrars, lookup ids), `BlockRef` (dimension and packed position) |
 | `api.material`, `api.recipe` | material families and machine recipes |
 | `api.process`, `api.event` | process conditions with world context; process, formation and collapse events |
-| `api.machine` | `MachineQuery` (`qnet:machine_query`), `MachineControl` (`qnet:machine_control`) |
-| `api.multiblock` | `StructureQuery` (`qnet:structure_query`) on a plant's controller or ports |
+| `api.machine` | `MachineQuery` (`qnet:machine_query`), `MachineControl` (`qnet:machine_control`); since 1.1.0 your machines in QNet's machine frame (`QNetApi.machines()`) |
+| `api.multiblock` | `StructureQuery` (`qnet:structure_query`) on a plant's controller or ports; since 1.1.0 your own multiblocks (`QNetApi.structures()`) |
+| `api.ui` | since 1.1.0: machine windows drawn by QNet (`QNetApi.screens()`) |
+| `api.claim` | since 1.1.0: claim protection for machines that act on the world (`QNetApi.claims()`) |
 | `api.storage`, `api.automation` | storage views and transactions; foreign machines for the Factory Controller |
 | `api.energy` | `HeatPort`: process heat between mods |
 | `api.resource` | `ResourceRef`: item, fluid or gas with a `long` amount |
@@ -71,6 +73,39 @@ Lookups are Fabric `BlockApiLookup` and NeoForge `BlockCapability` with the ids 
             List.of(ProductionStack.item("example:iron_plate", 1)), 100))
       : List.of());
   ```
+
+## Your own plants, windows and codex pages (since 1.1.0)
+
+* **Multiblocks** (`QNetApi.structures()`): register your roles (blocks come from your tag `<ns>:multiblock/<role>`) and
+  a fixed plan, layer by layer, with QNet's casing, glass and ports next to your blocks. Your controller links to QNet's
+  validation (`link(...)`, then `tick()` every server tick) and gets energy, items, fluids, gases and heat through
+  QNet's ports. Bad plans (port places on two outer faces, overlapping places, unknown roles) are refused when you
+  register them. The Build Projector and the codex build view show your plans.
+
+  ```java
+  QNetApi.structures().role("example:vat_frame");
+  QNetApi.structures().plan("example:vat")
+      .controller("example:vat_controller")
+      .key('F', "example:vat_frame").key('C', "qnet:casing").key('_', "qnet:air")
+      .portKey('P', Set.of("qnet:casing"), PortKind.ENERGY_INPUT, PortKind.FLUID_OUTPUT)
+      .layer(0, "F@F", "CCC", "FCF")
+      .layer(1, "CPC", "P_P", "CPC")
+      .layer(2, "FCF", "CPC", "FCF")
+      .ports(PortKind.ENERGY_INPUT, 1, 2)
+      .register();
+  ```
+
+* **Machine windows** (`QNetApi.screens()`): describe the window (bars, values, progress, switches, buttons, slots) and
+  QNet draws it with the player inventory, real slots and its telemetry tab. Labels are your translation keys; a bar
+  colour of 0 takes QNet's colour for the unit.
+* **Machine frame** (`QNetApi.machines()`): register your block and QNet's tools, the Factory Controller and the Jade
+  tooltips see it like a QNet machine; QNet's upgrade items with QNet's rules (`upgradeEffect`); the telemetry tab with
+  your own stop reasons.
+* **Claims** (`QNetApi.claims()`): ask the claim mods QNet is connected to (Open Parties and Claims, FTB Chunks) before
+  your machine acts on a place.
+* **Codex pages**: ship pages as resources in your namespace (`assets/<ns>/qnet_guide/<lang>/`); they appear in QNet's
+  codex with a badge, can link to QNet's pages and show the 3D build view of your structures. Format and generator:
+  [codex format 1](https://github.com/CptGummiball/QNet/blob/main/api/codex-format-1.md).
 
 ## Stability
 

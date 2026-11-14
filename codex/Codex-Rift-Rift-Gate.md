@@ -159,7 +159,7 @@ The ring stands upright, facing you when you look at the controller's front. Wit
 - **Corners:** the four corners outside the ring are free.
 - **Ports:** exactly one <img src="images/items/data_port.png" width="20" alt=""> **Quantum Data Port** in the front or back row of the plinth.
 
-At the default size the gate needs 124 ring segments, 252 casing (with the 13 port slots), 16 phase coils and the controller. The [Rift Build Projector](Codex-Rift-Building) shows every block.
+At the default size the gate needs 124 ring segments, 252 casing (with the 13 port slots), 16 phase coils and the controller. The [Build Projector](Codex-Rift-Building) shows every block.
 
 ## Ring size
 
