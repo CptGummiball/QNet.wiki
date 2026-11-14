@@ -46,6 +46,7 @@ Every recipe type, material form and the values of the machines are in the [Code
 | `api.multiblock` | `StructureQuery` (`qnet:structure_query`) on a plant's controller or ports; since 1.1.0 your own multiblocks (`QNetApi.structures()`) |
 | `api.ui` | since 1.1.0: machine windows drawn by QNet (`QNetApi.screens()`) |
 | `api.claim` | since 1.1.0: claim protection for machines that act on the world (`QNetApi.claims()`) |
+| `api.fuel` | since 1.1.0: your fuel gases in QNet's gas burners (`QNetApi.fuels()`) |
 | `api.storage`, `api.automation` | storage views and transactions; foreign machines for the Factory Controller |
 | `api.energy` | `HeatPort`: process heat between mods |
 | `api.resource` | `ResourceRef`: item, fluid or gas with a `long` amount |
@@ -100,7 +101,10 @@ Lookups are Fabric `BlockApiLookup` and NeoForge `BlockCapability` with the ids 
   colour of 0 takes QNet's colour for the unit.
 * **Machine frame** (`QNetApi.machines()`): register your block and QNet's tools, the Factory Controller and the Jade
   tooltips see it like a QNet machine; QNet's upgrade items with QNet's rules (`upgradeEffect`); the telemetry tab with
-  your own stop reasons.
+  your own stop reasons; for a single-block machine `ports(...)` offers energy input, items, fluids and gases on every
+  side to cables, pipes and hoppers of both loaders, without loader code of your own.
+* **Fuel gases** (`QNetApi.fuels()`): give your Pipster gas a heating value (1 to 16 HU/mB) and QNet's Gas Turbine,
+  Piston Engine and Gas Flare burn it; the Gas Compressor compresses it.
 * **Claims** (`QNetApi.claims()`): ask the claim mods QNet is connected to (Open Parties and Claims, FTB Chunks) before
   your machine acts on a place.
 * **Codex pages**: ship pages as resources in your namespace (`assets/<ns>/qnet_guide/<lang>/`); they appear in QNet's
