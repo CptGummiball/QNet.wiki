@@ -14,9 +14,9 @@ The Crusher grinds ores, raw metals, ingots and stone into dust and gravel. It i
 | Upgrade slots | 3 |
 | Recipe type | Crushing |
 
-![The Crusher screen: 1 input slot, 2 progress, 3 output slots, 4 upgrade slots (speed, efficiency, parallel), 5 energy bar, 6 status and redstone lines, 7 redstone mode button.](images/shots/crusher-en_us.png)
+![The Crusher screen: (1) input slot, (2) progress, (3) output slots, (4) upgrade slots (speed, efficiency, parallel), (5) energy bar, (6) status and redstone lines, (7) redstone mode button.](images/shots/crusher-en_us.png)
 
-*The Crusher screen: 1 input slot, 2 progress, 3 output slots, 4 upgrade slots (speed, efficiency, parallel), 5 energy bar, 6 status and redstone lines, 7 redstone mode button.*
+*The Crusher screen: (1) input slot, (2) progress, (3) output slots, (4) upgrade slots (speed, efficiency, parallel), (5) energy bar, (6) status and redstone lines, (7) redstone mode button.*
 
 ## What it does
 

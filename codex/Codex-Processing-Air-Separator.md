@@ -14,9 +14,9 @@ The Air Separator splits air into nitrogen, oxygen and argon. It needs nothing b
 | Upgrade slots | 3 |
 | Recipe type | Air Separation |
 
-![The Air Separator window: 1 input slots, 2 progress, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).](images/shots/air_separator-en_us.png)
+![The Air Separator window: (1) input, (2) progress, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).](images/shots/air_separator-en_us.png)
 
-*The Air Separator window: 1 input slots, 2 progress, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).*
+*The Air Separator window: (1) input, (2) progress, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).*
 
 ## What it does
 

@@ -2,9 +2,9 @@
 
 <p align="center"><img src="images/items/basic_dynamo.png" width="96" alt=""></p>
 
-![The Basic Dynamo window: 1 input slots, 5 energy and tank bars, 6 value, status and redstone lines.](images/shots/basic_dynamo-en_us.png)
+![The Basic Dynamo window: (1) input, (5) energy and tank bars, (6) value, status and redstone lines.](images/shots/basic_dynamo-en_us.png)
 
-*The Basic Dynamo window: 1 input slots, 5 energy and tank bars, 6 value, status and redstone lines.*
+*The Basic Dynamo window: (1) input, (5) energy and tank bars, (6) value, status and redstone lines.*
 
 The Basic Dynamo is your first generator. It burns furnace fuel and turns it into a steady stream of energy. It needs no components, so you can build it right at the start, and it powers the [first machines](Codex-Getting-Started-First-Machines) until boilers and turbines take over.
 

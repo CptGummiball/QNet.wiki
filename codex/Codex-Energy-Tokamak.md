@@ -187,9 +187,9 @@ Parts in this step: Tokamak Casing (A) ×120, Plasma Diagnostics (O) ×1
 
 <p align="center"><img src="images/items/isotope_separator.png" width="96" alt=""></p>
 
-![The Isotope Separator window: 5 energy and tank bars, 6 value, status and redstone lines.](images/shots/isotope_separator-en_us.png)
+![The Isotope Separator window: (5) energy and tank bars, (6) value, status and redstone lines.](images/shots/isotope_separator-en_us.png)
 
-*The Isotope Separator window: 5 energy and tank bars, 6 value, status and redstone lines.*
+*The Isotope Separator window: (5) energy and tank bars, (6) value, status and redstone lines.*
 
 Deuterium comes from the **Isotope Separator**, a single machine: it takes hydrogen (from the <img src="images/items/electrolyzer.png" width="20" alt=""> **Electrolyzer**) and makes one mB of deuterium from every 10 mB of hydrogen, for 400 E, up to 2 times per tick. Hydrogen goes in and deuterium comes out on every side; energy too. Its screen shows hydrogen, deuterium, energy and the deuterium made per tick.
 

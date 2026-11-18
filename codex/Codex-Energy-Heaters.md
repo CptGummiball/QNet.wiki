@@ -6,9 +6,9 @@ Two single machines connect heat with the rest of your plant: the **Electric Hea
 
 <p align="center"><img src="images/items/electric_heater.png" width="96" alt=""></p>
 
-![The Electric Heater window: 5 energy and tank bars, 6 value, status and redstone lines.](images/shots/electric_heater-en_us.png)
+![The Electric Heater window: (5) energy and tank bars, (6) value, status and redstone lines.](images/shots/electric_heater-en_us.png)
 
-*The Electric Heater window: 5 energy and tank bars, 6 value, status and redstone lines.*
+*The Electric Heater window: (5) energy and tank bars, (6) value, status and redstone lines.*
 
 The Electric Heater turns energy into heat for the block in front of it: a Heat Port of a plant (a boiler, a foundry, a salt store …) or a [Stirling Generator](Codex-Energy-Stirling-Generator). Use it to preheat a boiler, to run a heat consumer from surplus power, or to charge a [Molten-Salt Store](Codex-Energy-Molten-Salt-Store).
 
@@ -39,9 +39,9 @@ The Electric Heater turns energy into heat for the block in front of it: a Heat 
 
 <p align="center"><img src="images/items/heat_exchanger.png" width="96" alt=""></p>
 
-![The Heat Exchanger window: 5 energy and tank bars, 6 value, status and redstone lines.](images/shots/heat_exchanger-en_us.png)
+![The Heat Exchanger window: (5) energy and tank bars, (6) value, status and redstone lines.](images/shots/heat_exchanger-en_us.png)
 
-*The Heat Exchanger window: 5 energy and tank bars, 6 value, status and redstone lines.*
+*The Heat Exchanger window: (5) energy and tank bars, (6) value, status and redstone lines.*
 
 The Heat Exchanger closes the primary loop of a [Fission Reactor](Codex-Energy-Fission-Reactor) (and of every plant that gives Hot Coolant: [Tokamak](Codex-Energy-Tokamak), [Micro Black Hole Plant](Codex-Energy-Singularity-Plant), [Hawking Reactor](Codex-Energy-Hawking-Reactor), [Battery Hall](Codex-Energy-Battery-Hall)). The Hot Coolant gives its heat to feedwater and comes back as water; the feedwater boils into steam for a [Steam Turbine](Codex-Energy-Steam-Turbine). It needs no energy.
 

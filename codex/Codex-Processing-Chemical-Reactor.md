@@ -14,9 +14,9 @@ The Chemical Reactor is the all-round machine of the chemistry: it makes silicon
 | Upgrade slots | 3 |
 | Recipe type | Chemical Reaction |
 
-![The Chemical Reactor window: 1 input slots, 2 progress, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).](images/shots/chemical_reactor-en_us.png)
+![The Chemical Reactor window: (1) input, (2) progress, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).](images/shots/chemical_reactor-en_us.png)
 
-*The Chemical Reactor window: 1 input slots, 2 progress, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).*
+*The Chemical Reactor window: (1) input, (2) progress, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).*
 
 ## What it does
 

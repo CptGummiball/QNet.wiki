@@ -2,9 +2,9 @@
 
 <p align="center"><img src="images/items/tree_harvester.png" width="96" alt=""></p>
 
-![The Tree Harvester window: 1 input slots, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines.](images/shots/tree_harvester-en_us.png)
+![The Tree Harvester window: (1) input, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines.](images/shots/tree_harvester-en_us.png)
 
-*The Tree Harvester window: 1 input slots, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines.*
+*The Tree Harvester window: (1) input, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines.*
 
 The Tree Harvester fells whole trees in front of it, piece by piece, collects logs, saplings, sticks and apples, and plants a new sapling on the stump. It is a tier I machine: a wood and charcoal supply that runs by itself.
 

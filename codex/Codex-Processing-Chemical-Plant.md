@@ -21,7 +21,7 @@ Shown size: 7 wide, 6 high, 7 deep (adjustable: Width 7–11, Height 6–10, Dep
 
 | | Key | Block | Count |
 |---|---|---|---|
-| <img src="images/items/industrial_casing.png" width="24" alt=""> | A | Industrial Casing | 167 |
+| <img src="images/items/industrial_casing.png" width="24" alt=""> | A | Industrial Casing | 166 |
 | <img src="images/items/industrial_sight_glass.png" width="24" alt=""> | B | Industrial Sight Glass | 19 |
 | <img src="images/items/reactor_column.png" width="24" alt=""> | F | Reactor Column | 12 |
 | <img src="images/items/energy_input_hatch_t2.png" width="24" alt=""> | J | Energy Input Hatch (Tier 2) | 1 |
@@ -29,6 +29,7 @@ Shown size: 7 wide, 6 high, 7 deep (adjustable: Width 7–11, Height 6–10, Dep
 | <img src="images/items/fluid_output_port.png" width="24" alt=""> | G | Fluid Output Port | 1 |
 | <img src="images/items/gas_input_port.png" width="24" alt=""> | H | Gas Input Port | 1 |
 | <img src="images/items/gas_output_port.png" width="24" alt=""> | I | Gas Output Port | 1 |
+| <img src="images/items/heat_port.png" width="24" alt=""> | K | Heat Port | 1 |
 | <img src="images/items/item_input_port.png" width="24" alt=""> | C | Item Input Port | 1 |
 | <img src="images/items/item_output_port.png" width="24" alt=""> | D | Item Output Port | 1 |
 | <img src="images/items/chemical_plant_controller.png" width="24" alt=""> | 0 | Chemical Plant Controller | 1 |
@@ -47,7 +48,7 @@ Parts in this step: Industrial Casing (A) ×49
 
 <img src="images/guides/chemical_plant/step_02.png" alt=""> <img src="images/guides/chemical_plant/grid_02.png" alt="Top-down map of the layer: the yellow bar marks the controller wall.">
 
-Parts in this step: Industrial Casing (A) ×13, Industrial Sight Glass (B) ×4, Reactor Column (F) ×4, Chemical Plant Controller (0) ×1, Fluid Input Port (E) ×1, Fluid Output Port (G) ×1, Gas Input Port (H) ×1, Gas Output Port (I) ×1, Item Input Port (C) ×1, Item Output Port (D) ×1
+Parts in this step: Industrial Casing (A) ×12, Industrial Sight Glass (B) ×4, Reactor Column (F) ×4, Chemical Plant Controller (0) ×1, Fluid Input Port (E) ×1, Fluid Output Port (G) ×1, Gas Input Port (H) ×1, Gas Output Port (I) ×1, Heat Port (K) ×1, Item Input Port (C) ×1, Item Output Port (D) ×1
 
 #### Step 3: Layers 3–4 (identical)
 

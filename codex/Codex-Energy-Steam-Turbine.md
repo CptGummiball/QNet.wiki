@@ -2,9 +2,9 @@
 
 <p align="center"><img src="images/items/turbine_controller.png" width="96" alt=""></p>
 
-![The Condenser window: 5 energy and tank bars, 6 value, status and redstone lines.](images/shots/condenser-en_us.png)
+![The Condenser window: (5) energy and tank bars, (6) value, status and redstone lines.](images/shots/condenser-en_us.png)
 
-*The Condenser window: 5 energy and tank bars, 6 value, status and redstone lines.*
+*The Condenser window: (5) energy and tank bars, (6) value, status and redstone lines.*
 
 The Steam Turbine turns steam into energy. Steam drives a rotor with real inertia: it spins up slowly, keeps turning for a while without steam and delivers its full output at the rated speed of 1,800 rpm. The used steam leaves as Exhaust Steam, which the <img src="images/items/condenser.png" width="20" alt=""> **Condenser** turns back into water. Together with an [Industrial Boiler](Codex-Energy-Industrial-Boiler) it is the first real power plant, tier I.
 

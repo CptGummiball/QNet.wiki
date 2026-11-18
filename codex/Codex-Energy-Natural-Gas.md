@@ -2,9 +2,9 @@
 
 <p align="center"><img src="images/items/gas_derrick_controller.png" width="96" alt=""></p>
 
-![The Gas Flare window: 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).](images/shots/gas_flare-en_us.png)
+![The Gas Flare window: (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).](images/shots/gas_flare-en_us.png)
 
-*The Gas Flare window: 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).*
+*The Gas Flare window: (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).*
 
 Natural gas is a fuel gas you do not make but extract: from gas fields deep below the world, with a Gas Derrick. You find the fields with the <img src="images/items/gas_prospector.png" width="20" alt=""> **Gas Prospector**. Natural gas carries twice the heat of syngas and needs nothing but a little energy to get out of the ground. The derrick is a tier I plant.
 

@@ -14,9 +14,9 @@ The Crystallizer grows crystals: a seed item, a fluid and a protective gas becom
 | Upgrade slots | 3 |
 | Recipe type | Crystallizing |
 
-![The Crystallizer window: 1 input slots, 2 progress, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).](images/shots/crystallizer-en_us.png)
+![The Crystallizer window: (1) input, (2) progress, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).](images/shots/crystallizer-en_us.png)
 
-*The Crystallizer window: 1 input slots, 2 progress, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).*
+*The Crystallizer window: (1) input, (2) progress, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).*
 
 ## What it does
 

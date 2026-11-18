@@ -14,9 +14,9 @@ The Assembler is a small 3D printer for parts. It runs QNet's assembly recipes (
 | Upgrade slots | 0 |
 | Recipe type | Assembly |
 
-![The Assembler window: 1 input slots, 2 progress, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).](images/shots/assembler-en_us.png)
+![The Assembler window: (1) input, (2) progress, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).](images/shots/assembler-en_us.png)
 
-*The Assembler window: 1 input slots, 2 progress, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).*
+*The Assembler window: (1) input, (2) progress, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).*
 
 ## The screen
 

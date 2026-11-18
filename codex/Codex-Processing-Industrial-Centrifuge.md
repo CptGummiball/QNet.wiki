@@ -14,9 +14,9 @@ The Industrial Centrifuge spins raw metals and loose material apart into what is
 | Upgrade slots | 3 |
 | Recipe type | Centrifuging |
 
-![The Industrial Centrifuge window: 1 input slots, 2 progress, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).](images/shots/industrial_centrifuge-en_us.png)
+![The Industrial Centrifuge window: (1) input, (2) progress, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).](images/shots/industrial_centrifuge-en_us.png)
 
-*The Industrial Centrifuge window: 1 input slots, 2 progress, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).*
+*The Industrial Centrifuge window: (1) input, (2) progress, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).*
 
 ## What it does
 

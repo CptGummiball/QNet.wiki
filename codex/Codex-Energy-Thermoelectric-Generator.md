@@ -2,9 +2,9 @@
 
 <p align="center"><img src="images/items/thermoelectric_generator.png" width="96" alt=""></p>
 
-![The Thermoelectric Generator window: 5 energy and tank bars, 6 value, status and redstone lines.](images/shots/thermoelectric_generator-en_us.png)
+![The Thermoelectric Generator window: (5) energy and tank bars, (6) value, status and redstone lines.](images/shots/thermoelectric_generator-en_us.png)
 
-*The Thermoelectric Generator window: 5 energy and tank bars, 6 value, status and redstone lines.*
+*The Thermoelectric Generator window: (5) energy and tank bars, (6) value, status and redstone lines.*
 
 The Thermoelectric Generator makes energy from a temperature difference: something hot on one side, something cold on another. It burns nothing and runs forever once it is placed between lava and ice. It is a tier I block and a good second generator next to the [Basic Dynamo](Codex-Energy-Basic-Dynamo).
 

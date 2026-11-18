@@ -23,12 +23,13 @@ Shown size: 5 wide, 5 high, 5 deep (adjustable: Height 4–8).
 
 | | Key | Block | Count |
 |---|---|---|---|
-| <img src="images/items/refractory_bricks.png" width="24" alt=""> | A | Refractory Bricks | 78 |
+| <img src="images/items/refractory_bricks.png" width="24" alt=""> | A | Refractory Bricks | 77 |
 | <img src="images/items/industrial_sight_glass.png" width="24" alt=""> | B | Industrial Sight Glass | 8 |
 | <img src="images/items/induction_coil.png" width="24" alt=""> | E | Induction Coil | 4 |
-| <img src="images/items/casting_basin.png" width="24" alt=""> | H | Casting Basin | 3 |
+| <img src="images/items/casting_basin.png" width="24" alt=""> | I | Casting Basin | 3 |
 | <img src="images/items/energy_input_hatch_t3.png" width="24" alt=""> | F | Energy Input Hatch (Tier 3) | 1 |
 | <img src="images/items/gas_input_port.png" width="24" alt=""> | G | Gas Input Port | 1 |
+| <img src="images/items/heat_port.png" width="24" alt=""> | H | Heat Port | 1 |
 | <img src="images/items/item_input_port.png" width="24" alt=""> | C | Item Input Port | 1 |
 | <img src="images/items/item_output_port.png" width="24" alt=""> | D | Item Output Port | 1 |
 | <img src="images/items/foundry_controller.png" width="24" alt=""> | 0 | Foundry Controller | 1 |
@@ -47,7 +48,7 @@ Parts in this step: Refractory Bricks (A) ×25
 
 <img src="images/guides/foundry/step_02.png" alt=""> <img src="images/guides/foundry/grid_02.png" alt="Top-down map of the layer: the yellow bar marks the controller wall.">
 
-Parts in this step: Refractory Bricks (A) ×5, Casting Basin (H) ×3, Induction Coil (E) ×2, Industrial Sight Glass (B) ×2, Foundry Controller (0) ×1, Gas Input Port (G) ×1, Item Input Port (C) ×1, Item Output Port (D) ×1
+Parts in this step: Refractory Bricks (A) ×4, Casting Basin (I) ×3, Induction Coil (E) ×2, Industrial Sight Glass (B) ×2, Foundry Controller (0) ×1, Gas Input Port (G) ×1, Heat Port (H) ×1, Item Input Port (C) ×1, Item Output Port (D) ×1
 
 #### Step 3: Layer 3
 

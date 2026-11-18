@@ -24,13 +24,14 @@ Shown size: 9 wide, 9 high, 9 deep.
 | | Key | Block | Count |
 |---|---|---|---|
 | <img src="images/items/quantum_casing.png" width="24" alt=""> | A | Quantum Casing | 334 |
-| <img src="images/items/industrial_sight_glass.png" width="24" alt=""> | B | Industrial Sight Glass | 46 |
-| <img src="images/items/field_coil.png" width="24" alt=""> | F | Field Coil | 24 |
-| <img src="images/items/energy_input_hatch_t5.png" width="24" alt=""> | H | Energy Input Hatch (Tier 5) | 2 |
-| <img src="images/items/fabrication_core.png" width="24" alt=""> | G | Fabrication Core | 1 |
+| <img src="images/items/industrial_sight_glass.png" width="24" alt=""> | B | Industrial Sight Glass | 45 |
+| <img src="images/items/field_coil.png" width="24" alt=""> | G | Field Coil | 24 |
+| <img src="images/items/energy_input_hatch_t5.png" width="24" alt=""> | I | Energy Input Hatch (Tier 5) | 2 |
+| <img src="images/items/fabrication_core.png" width="24" alt=""> | H | Fabrication Core | 1 |
 | <img src="images/items/fluid_input_port.png" width="24" alt=""> | D | Fluid Input Port | 1 |
+| <img src="images/items/gas_input_port.png" width="24" alt=""> | E | Gas Input Port | 1 |
 | <img src="images/items/item_input_port.png" width="24" alt=""> | C | Item Input Port | 1 |
-| <img src="images/items/item_output_port.png" width="24" alt=""> | E | Item Output Port | 1 |
+| <img src="images/items/item_output_port.png" width="24" alt=""> | F | Item Output Port | 1 |
 | <img src="images/items/quantum_facility_controller.png" width="24" alt=""> | 0 | Quantum Facility Controller | 1 |
 
 ### Step by step
@@ -47,7 +48,7 @@ Parts in this step: Quantum Casing (A) ×81
 
 <img src="images/guides/quantum_facility/step_02.png" alt=""> <img src="images/guides/quantum_facility/grid_02.png" alt="Top-down map of the layer: the yellow bar marks the controller wall.">
 
-Parts in this step: Quantum Casing (A) ×24, Industrial Sight Glass (B) ×4, Fluid Input Port (D) ×1, Item Input Port (C) ×1, Item Output Port (E) ×1, Quantum Facility Controller (0) ×1
+Parts in this step: Quantum Casing (A) ×24, Industrial Sight Glass (B) ×3, Fluid Input Port (D) ×1, Gas Input Port (E) ×1, Item Input Port (C) ×1, Item Output Port (F) ×1, Quantum Facility Controller (0) ×1
 
 #### Step 3: Layers 3–4 (identical)
 
@@ -61,7 +62,7 @@ Parts in this step: Quantum Casing (A) ×25, Industrial Sight Glass (B) ×7
 
 <img src="images/guides/quantum_facility/step_04.png" alt=""> <img src="images/guides/quantum_facility/grid_04.png" alt="Top-down map of the layer: the yellow bar marks the controller wall.">
 
-Parts in this step: Quantum Casing (A) ×25, Field Coil (F) ×24, Industrial Sight Glass (B) ×7, Fabrication Core (G) ×1
+Parts in this step: Quantum Casing (A) ×25, Field Coil (G) ×24, Industrial Sight Glass (B) ×7, Fabrication Core (H) ×1
 
 #### Step 5: Layers 6–8 (identical)
 
@@ -75,7 +76,7 @@ Parts in this step: Quantum Casing (A) ×25, Industrial Sight Glass (B) ×7
 
 <img src="images/guides/quantum_facility/step_06.png" alt=""> <img src="images/guides/quantum_facility/grid_06.png" alt="Top-down map of the layer: the yellow bar marks the controller wall.">
 
-Parts in this step: Quantum Casing (A) ×79, Energy Input Hatch (Tier 5) (H) ×2
+Parts in this step: Quantum Casing (A) ×79, Energy Input Hatch (Tier 5) (I) ×2
 
 ## Rules
 

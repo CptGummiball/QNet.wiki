@@ -14,9 +14,9 @@ The Plant Processor presses plants: seeds into plant oil, crops, kelp, leaves an
 | Upgrade slots | 3 |
 | Recipe type | Plant Processing |
 
-![The Plant Processor window: 1 input slots, 2 progress, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).](images/shots/plant_processor-en_us.png)
+![The Plant Processor window: (1) input, (2) progress, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).](images/shots/plant_processor-en_us.png)
 
-*The Plant Processor window: 1 input slots, 2 progress, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).*
+*The Plant Processor window: (1) input, (2) progress, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).*
 
 ## What it does
 

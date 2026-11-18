@@ -14,9 +14,9 @@ The Induction Furnace smelts with energy instead of fuel: every furnace recipe o
 | Upgrade slots | 3 |
 | Recipe type | Induction Smelting |
 
-![The Induction Furnace window: 1 input slots, 2 progress, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).](images/shots/induction_furnace-en_us.png)
+![The Induction Furnace window: (1) input, (2) progress, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).](images/shots/induction_furnace-en_us.png)
 
-*The Induction Furnace window: 1 input slots, 2 progress, 3 output slots, 4 upgrade slots, 5 energy and tank bars, 6 value, status and redstone lines, 7 buttons (redstone mode, telemetry, codex).*
+*The Induction Furnace window: (1) input, (2) progress, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).*
 
 ## What it does
 
