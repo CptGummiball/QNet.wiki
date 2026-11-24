@@ -31,16 +31,16 @@ Steel Plate is a component, tier 1.
 | Coolant Channel | Crafting |
 | Cryocooler | Crafting |
 | Crystallizer | Crafting |
+| Decontamination Station | Crafting |
 | Derrick Frame | Crafting |
 | Divertor | Crafting |
 | Drill Pipe | Crafting |
 | Dump Resistor | Crafting |
 | Engine Cylinder | Crafting |
 | Engine Generator | Crafting |
+| Fermenter Wall | Crafting |
+| Food Fabricator | Crafting |
 | Fuel Assembly | Crafting |
 | Fuel Fabricator | Crafting |
 | Gas Engine Controller | Crafting |
 | Bulk Tank Casing | Crafting |
-| Gear Mold | Crafting |
-| Geiger Counter | Crafting |
-| Geothermal Heat Exchanger | Crafting |

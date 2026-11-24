@@ -17,6 +17,7 @@ Steel Gear is a component, tier 1.
 | Assembler | Crafting |
 | Cryocooler | Crafting |
 | Engine Cylinder | Crafting |
+| Food Fabricator | Crafting |
 | Gas Compressor | Crafting |
 | Plasma Injector | Crafting |
 | Pump | Crafting |

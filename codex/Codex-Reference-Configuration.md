@@ -107,6 +107,7 @@ What "switched off" means:
 - `radiation.enabled` (default true): radiation of running nuclear plants, of meltdowns and radiation flashes and of carried waste: damage over time to living beings nearby. Lead blocks and the radiation suit protect. Always off in safe mode.
 - `radiation.reachScale` (default 1.0, allowed 0.25–2.0): scales how far radiation reaches.
 - `radiation.strengthScale` (default 1.0, allowed 0.0–4.0): scales the damage radiation does (0 = none; Geiger Counters still measure the unscaled field).
+- `radiation.persistentContamination` (default false): meltdowns and radiation flashes leave a contaminated zone that does not fade by itself; the Decontamination Station cleans it. Off: radiation after an incident only fades.
 
 ## terrain
 

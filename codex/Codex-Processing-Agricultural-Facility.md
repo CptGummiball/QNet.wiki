@@ -178,7 +178,7 @@ The plants stand in the beds with their real look and grow stage by stage. The c
 |---|---|---|---|---|
 |  |  |  |  |
 | Dirt | Dirt | Dirt | → <img src="images/items/planter_bed.png" width="32" alt=""> Planter Bed |
-| Planks | <img src="images/items/industrial_casing.png" width="32" alt=""> | Planks |  |
+| Oak Planks | <img src="images/items/industrial_casing.png" width="32" alt=""> | Oak Planks |  |
 
 > [!TIP]
 > **Speed costs more than room**

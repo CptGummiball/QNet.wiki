@@ -2,11 +2,11 @@
 
 <p align="center"><img src="images/items/electrolyzer.png" width="96" alt=""></p>
 
+The Electrolyzer splits water into hydrogen and oxygen with energy. Switched to fuel cell mode it does the reverse: it burns hydrogen and oxygen back into water and gives out energy. It is the simplest source of both gases and needs only early parts.
+
 ![The Electrolyzer window: (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).](images/shots/electrolyzer-en_us.png)
 
 *The Electrolyzer window: (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).*
-
-The Electrolyzer splits water into hydrogen and oxygen with energy. Switched to fuel cell mode it does the reverse: it burns hydrogen and oxygen back into water and gives out energy. It is the simplest source of both gases and needs only early parts.
 
 ## Electrolysis
 

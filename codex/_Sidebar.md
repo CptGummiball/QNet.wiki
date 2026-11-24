@@ -40,9 +40,11 @@
 - [SMES](Codex-Energy-Smes)
 - [Dimensional Store](Codex-Energy-Dimensional-Store)
 - [Process Heat](Codex-Energy-Process-Heat)
+- [Copper Heat Line](Codex-Energy-Heat-Line)
 - [Electric Heater and Heat Exchanger](Codex-Energy-Heaters)
 - [Incidents and Safety](Codex-Energy-Incidents)
 - [Radiation](Codex-Energy-Radiation)
+- [Decontamination](Codex-Energy-Decontamination)
 
 **Processing**
 - [Crusher](Codex-Processing-Crusher)
@@ -51,6 +53,8 @@
 - [Assembler](Codex-Processing-Assembler)
 - [Plant Processor](Codex-Processing-Plant-Processor)
 - [Farming Station](Codex-Processing-Farming-Station)
+- [Food Fabricator](Codex-Processing-Food-Fabricator)
+- [Biogas Fermenter](Codex-Processing-Biogas-Fermenter)
 - [Tree Harvester](Codex-Processing-Tree-Harvester)
 - [Electrolyzer](Codex-Processing-Electrolyzer)
 - [Air Separator](Codex-Processing-Air-Separator)

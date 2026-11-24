@@ -174,7 +174,7 @@ The server's `volt.generatorOutputMultiplier` (default 1.0, allowed 0.01–100.0
 
 | | | | | |
 |---|---|---|---|---|
-| Wool | Wool | Wool |  |
+| White Wool | White Wool | White Wool |  |
 | <img src="images/items/iron_plate.png" width="32" alt=""> | <img src="images/items/iron_plate.png" width="32" alt=""> | <img src="images/items/iron_plate.png" width="32" alt=""> | → <img src="images/items/wind_rotor_blade.png" width="32" alt=""> Wind Rotor Blade Segment |
 
 | | | | | |

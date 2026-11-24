@@ -2,11 +2,11 @@
 
 <p align="center"><img src="images/items/farming_station.png" width="96" alt=""></p>
 
+The Farming Station plants, harvests and tends a field in front of it, all on its own: it sows from its seed slots, picks what is ripe, replants, fertilizes and keeps the farmland wet. The harvest lands in its output slots, ready for pipes. It is a tier I machine and runs on any energy source.
+
 ![The Farming Station window: (1) input, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).](images/shots/farming_station-en_us.png)
 
 *The Farming Station window: (1) input, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines, (7) buttons (redstone mode, telemetry, codex).*
-
-The Farming Station plants, harvests and tends a field in front of it, all on its own: it sows from its seed slots, picks what is ripe, replants, fertilizes and keeps the farmland wet. The harvest lands in its output slots, ready for pipes. It is a tier I machine and runs on any energy source.
 
 ## The field
 

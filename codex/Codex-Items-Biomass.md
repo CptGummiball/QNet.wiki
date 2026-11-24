@@ -9,5 +9,5 @@ Biomass is part of QNet. More on: Gasifier, Industrial Boiler
 | In | Machine | E/t | Ticks |
 |---|---|---|---|
 | Wheat Crops, Wheat Crops, Wheat Crops, Wheat Crops, Wheat Crops, Wheat Crops | Crafting | – | – |
-| any Leaves, any Leaves, any Leaves, any Leaves | Crafting | – | – |
-| any Saplings, any Saplings | Crafting | – | – |
+| any Oak Leaves, any Oak Leaves, any Oak Leaves, any Oak Leaves | Crafting | – | – |
+| any Oak Sapling, any Oak Sapling | Crafting | – | – |

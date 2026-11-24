@@ -15,7 +15,7 @@ A Rift Complex goes through a fixed series of states, from the bare gate to the 
 | DIALING | The rift is being opened. | STABILIZING. |
 | STABILIZING | The field is built up. | ONLINE, or a fault if the stability is too low. |
 | ONLINE | The rift is open. | Start jobs. |
-| EXTRACTING | The rift is open and at least one job works a deposit here. |  |
+| EXTRACTING | The rift is open and at least one job works a deposit here. | ONLINE again when no job works here any more. |
 | SHUTDOWN | Controlled shutdown. | STANDBY. |
 | FAULT | Something went wrong; the console shows why. | Fix it and press Acknowledge. |
 

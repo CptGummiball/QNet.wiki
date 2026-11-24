@@ -9,14 +9,14 @@ The Rift structures are built from <img src="images/items/dimensional_casing.png
 | Part | Gate | Injection | Tower (each) | Computation | Observatory | Extraction | Receiver |
 |---|---|---|---|---|---|---|---|
 | <img src="images/items/dimensional_casing.png" width="20" alt=""> **Dimensional Casing** (with port slots) | 252 | 261 | 97 | 210 | 85 | 218 | 253 |
-| <img src="images/items/dimensional_glass.png" width="20" alt=""> **Dimensional Glass** |  | 307 | 119 | 167 |  |  | 196 |
-| <img src="images/items/rift_ring_segment.png" width="20" alt=""> **Rift Ring Segment** | 124 |  |  |  |  |  |  |
-| <img src="images/items/phase_coil.png" width="20" alt=""> **Phase Coil** | 16 | 57 | 20 |  | 11 | 25 |  |
-| <img src="images/items/flux_capacitor_core.png" width="20" alt=""> **Flux Capacitor Core** |  | 117 |  |  |  |  |  |
-| <img src="images/items/logic_matrix.png" width="20" alt=""> **Logic Matrix** |  |  |  | 72 |  |  |  |
-| <img src="images/items/sensor_lens.png" width="20" alt=""> **Sensor Lens** |  |  |  |  | 4 |  |  |
-| <img src="images/items/extraction_emitter.png" width="20" alt=""> **Extraction Emitter** |  |  |  |  |  | 10 |  |
-| <img src="images/items/matter_condenser.png" width="20" alt=""> **Matter Condenser** |  |  |  |  |  |  | 63 |
+| <img src="images/items/dimensional_glass.png" width="20" alt=""> **Dimensional Glass** | – | 307 | 119 | 167 | – | – | 196 |
+| <img src="images/items/rift_ring_segment.png" width="20" alt=""> **Rift Ring Segment** | 124 | – | – | – | – | – | – |
+| <img src="images/items/phase_coil.png" width="20" alt=""> **Phase Coil** | 16 | 57 | 20 | – | 11 | 25 | – |
+| <img src="images/items/flux_capacitor_core.png" width="20" alt=""> **Flux Capacitor Core** | – | 117 | – | – | – | – | – |
+| <img src="images/items/logic_matrix.png" width="20" alt=""> **Logic Matrix** | – | – | – | 72 | – | – | – |
+| <img src="images/items/sensor_lens.png" width="20" alt=""> **Sensor Lens** | – | – | – | – | 4 | – | – |
+| <img src="images/items/extraction_emitter.png" width="20" alt=""> **Extraction Emitter** | – | – | – | – | – | 10 | – |
+| <img src="images/items/matter_condenser.png" width="20" alt=""> **Matter Condenser** | – | – | – | – | – | – | 63 |
 
 The gate numbers are for the default ring of 21 blocks. The casing numbers include the port slots: one of them takes the <img src="images/items/data_port.png" width="20" alt=""> **Quantum Data Port**, and in the Power Injection Array and the receiver further slots take hatches and output ports instead of casing. You also need the controller of each structure, and four Stabilization Towers.
 

@@ -2,11 +2,11 @@
 
 <p align="center"><img src="images/items/tree_harvester.png" width="96" alt=""></p>
 
+The Tree Harvester fells whole trees in front of it, piece by piece, collects logs, saplings, sticks and apples, and plants a new sapling on the stump. It is a tier I machine: a wood and charcoal supply that runs by itself.
+
 ![The Tree Harvester window: (1) input, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines.](images/shots/tree_harvester-en_us.png)
 
 *The Tree Harvester window: (1) input, (3) output, (4) upgrades, (5) energy and tank bars, (6) value, status and redstone lines.*
-
-The Tree Harvester fells whole trees in front of it, piece by piece, collects logs, saplings, sticks and apples, and plants a new sapling on the stump. It is a tier I machine: a wood and charcoal supply that runs by itself.
 
 ## The area
 
@@ -80,7 +80,7 @@ The Tree Harvester needs iron plates, an iron axe, two logs, a stonecutter and r
 | | | | | |
 |---|---|---|---|---|
 | <img src="images/items/iron_plate.png" width="32" alt=""> | Iron Axe | <img src="images/items/iron_plate.png" width="32" alt=""> |  |
-| Logs | Stonecutter | Logs | → <img src="images/items/tree_harvester.png" width="32" alt=""> Tree Harvester |
+| Oak Log | Stonecutter | Oak Log | → <img src="images/items/tree_harvester.png" width="32" alt=""> Tree Harvester |
 | <img src="images/items/iron_plate.png" width="32" alt=""> | Redstone Dust | <img src="images/items/iron_plate.png" width="32" alt=""> |  |
 
 When you break it, it keeps its energy; the items in its slots and the upgrades drop. Placed again, it works for the player who placed it.

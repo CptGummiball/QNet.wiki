@@ -38,9 +38,9 @@ Copper Wire is a component, tier 1.
 | Geiger Counter | Crafting |
 | Generator Coil | Crafting |
 | Heat Exchanger Tubes | Crafting |
+| Copper Heat Line | Crafting |
 | Heat Port | Crafting |
 | Isotope Separator | Crafting |
+| Multimeter | Crafting |
 | PV Module | Crafting |
 | Stirling Generator | Crafting |
-| Thermoelectric Generator | Crafting |
-| Wind Generator | Crafting |

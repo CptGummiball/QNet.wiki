@@ -23,6 +23,7 @@ Iron Plate is part of QNet.
 | Energy Cell | Crafting |
 | Energy Transformer | Crafting |
 | Farming Station | Crafting |
+| Fermenter Wall | Crafting |
 | Fluid Tank | Crafting |
 | Gas Compressor | Crafting |
 | Gas Flare | Crafting |
@@ -43,4 +44,3 @@ Iron Plate is part of QNet.
 | Wind Generator | Crafting |
 | Wind Rotor Blade Segment | Crafting |
 | Wind Rotor Hub | Crafting |
-| Wind Turbine Tower | Crafting |

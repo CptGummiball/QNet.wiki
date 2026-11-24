@@ -21,6 +21,7 @@ Copper Coil is a component, tier 1. More on: Air Separator, Chemical Reactor, Cr
 | Chemical Reactor | Crafting |
 | Crystallizer | Crafting |
 | Energy Input Hatch (Tier 3) | Crafting |
+| Food Fabricator | Crafting |
 | Grow Light | Crafting |
 | Induction Coil | Crafting |
 | Servo Motor | Assembly |

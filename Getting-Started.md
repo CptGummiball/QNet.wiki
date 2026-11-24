@@ -51,6 +51,8 @@ Turbine for power, or the Foundry for metals.
   ([Teams and Rights](Codex-Getting-Started-Teams)).
 * Machines take speed and parallel upgrades, plants take plant modules
   ([Upgrades and Plant Modules](Codex-Getting-Started-Upgrades)).
+* The **Multimeter** shows the values of any QNet block next to the crosshair with one right-click, without opening its
+  window ([Tools](Codex-Reference-Tools)).
 
 ## Where next?
 

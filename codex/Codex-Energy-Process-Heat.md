@@ -8,7 +8,7 @@ Many QNet plants make heat as a by-product, and many others can use heat instead
 
 - One HU is about one E on the steam path: a boiler turns 1 HU into 1 mB of steam, a steam turbine turns 1 mB of steam into 1 E.
 - Hot Coolant carries 10 HU per mB. A [Heat Exchanger](Codex-Energy-Heaters) turns it into steam.
-- Heat cannot be stored in a tank or sent through pipes. It only moves from block to block, every tick.
+- Heat cannot be stored in a tank or sent through fluid pipes. It moves from block to block, every tick, or over a distance through a [Copper Heat Line](Codex-Energy-Heat-Line), which loses a little on the way.
 
 ## How heat moves
 

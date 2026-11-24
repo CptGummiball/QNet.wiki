@@ -94,6 +94,23 @@ The monitor gives a signal on every side:
 
 The needle of the gauge on the desk follows the stored level, from empty on the left to full on the right. The class lamps show the shedding stage.
 
+## Grid monitor wall
+
+<p align="center"></p>
+
+The grid monitor wall shows a Grid Monitor's readings in the world, for everyone and without a window.
+
+- **Building the wall:** set wall blocks side by side, all facing the same way. They join into one display of up to 8 × 8, like the Rift monitor; Rift monitors and grid walls do not join each other.
+- **Binding it:** select the Grid Monitor with the Quanta Linker, then click the wall. The whole wall is bound.
+- **Pages:** right-click to turn the page, sneak to go back. Page 1 shows the storage fill, generation, consumption, balance, stored energy, the running and paused blocks and the load shedding stage. Page 2 lists the linked blocks with their power and priority, as many as the wall is high.
+- The readings come from the Grid Monitor and are renewed every second.
+
+| | | | | |
+|---|---|---|---|---|
+| <img src="images/items/steel_plate.png" width="32" alt=""> | Glass Pane | <img src="images/items/steel_plate.png" width="32" alt=""> |  |
+| Glass Pane | <img src="images/items/basic_circuit.png" width="32" alt=""> | Glass Pane | →  Grid Monitor Wall |
+| <img src="images/items/steel_plate.png" width="32" alt=""> | Glass Pane | <img src="images/items/steel_plate.png" width="32" alt=""> |  |
+
 ## Building it
 
 The monitor needs no energy.

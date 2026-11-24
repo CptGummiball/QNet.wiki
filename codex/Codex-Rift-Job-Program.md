@@ -53,9 +53,9 @@ A fault stops the program: "Stopped: the complex reported a fault." Acknowledge 
 | … added to the program. | The address was added. |
 | The program holds at most … addresses. | The list is full. |
 | Only addresses from your atlas can be added. | The address is not (or no longer visibly) in the atlas. |
-| Address removed from the program. |  |
+| Address removed from the program. | The entry was taken out of the list. |
 | Add an address first. | Start with an empty program. |
-| Program started. / Program stopped. |  |
+| Program started. / Program stopped. | Your click on Start or Stop took effect. |
 | Skipped …: … | The entry was refused, with the reason. |
 | Program finished. | The last entry is done and Repeat is off. |
 | Stopped: the complex reported a fault. | See above. |

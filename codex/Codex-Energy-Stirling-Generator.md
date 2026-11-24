@@ -2,11 +2,11 @@
 
 <p align="center"><img src="images/items/stirling_generator.png" width="96" alt=""></p>
 
+The Stirling Generator turns heat that is already there into electricity: hot blocks below it, a Heat Port of a plant, an <img src="images/items/electric_heater.png" width="20" alt=""> **Electric Heater** or a [Geothermal Heat Exchanger](Codex-Energy-Geothermal-Exchanger) next to it. A hot head drives a piston engine with a flywheel; the colder its other side, the more energy it gets out of the heat. It is a tier I block.
+
 ![The Stirling Generator window: (5) energy and tank bars, (6) value, status and redstone lines.](images/shots/stirling_generator-en_us.png)
 
 *The Stirling Generator window: (5) energy and tank bars, (6) value, status and redstone lines.*
-
-The Stirling Generator turns heat that is already there into electricity: hot blocks below it, a Heat Port of a plant, an <img src="images/items/electric_heater.png" width="20" alt=""> **Electric Heater** or a [Geothermal Heat Exchanger](Codex-Energy-Geothermal-Exchanger) next to it. A hot head drives a piston engine with a flywheel; the colder its other side, the more energy it gets out of the heat. It is a tier I block.
 
 ## How it works
 

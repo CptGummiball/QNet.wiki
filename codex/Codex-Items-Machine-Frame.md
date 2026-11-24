@@ -19,6 +19,8 @@ Machine Frame is a component, tier 1. More on: Tiers and Components, Air Separat
 | Air Separator | Crafting |
 | Chemical Reactor | Crafting |
 | Crystallizer | Crafting |
+| Decontamination Station | Crafting |
+| Food Fabricator | Crafting |
 | Industrial Centrifuge | Crafting |
 | Industrial Frame | Assembly |
 | Storage Controller | Crafting |

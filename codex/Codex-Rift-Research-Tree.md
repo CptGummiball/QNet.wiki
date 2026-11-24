@@ -22,7 +22,7 @@ The time of every project is multiplied by `rift.research.timeScale` (default 1.
 
 | Project | Requires | Data | Samples | Energy | Time | Effect |
 |---|---|---|---|---|---|---|
-| Interferometry |  | 15 |  | 8M FE | 1 min | Precision tier 1: blind-scan signals start a third sharper, triangulation narrows faster (÷2.5). |
+| Interferometry | – | 15 | – | 8M FE | 1 min | Precision tier 1: blind-scan signals start a third sharper, triangulation narrows faster (÷2.5). |
 | Spectral Analysis | Interferometry | 30 | 1 any | 12M FE | 1.5 min | Unlocks the spectral search for one material family. |
 | Quantum Phase Lock | Spectral Analysis | 60 | 2 any | 25M FE | 2 min | Precision tier 2: signals start at a third of the blind uncertainty, triangulation ÷3. |
 | Coordinate Synthesis | Quantum Phase Lock | 120 | 1 Anomaly, 3 any | 60M FE | 3 min | Precision tier 3: a sixth of the uncertainty, triangulation ÷4, and the focused probe of any address. |
@@ -30,7 +30,7 @@ The time of every project is multiplied by `rift.research.timeScale` (default 1.
 | Deep Survey | Spectral Analysis | 35 | 1 Oceanic | 15M FE | 1.5 min | Surveys and analyses take 50 % of the time. |
 | Phase Anchors II | Phase Anchors I, Quantum Phase Lock | 80 | 1 Crystalline | 40M FE | 2.5 min | Another +0.1 reach. |
 | Sector Sweep | Deep Survey | 50 | 1 Volcanic, 1 any | 25M FE | 2 min | Unlocks the sector sweep around a known address. |
-| Receiver Expansion |  | 10 |  | 5M FE | 45 s | Makes the receiver buffer for items, fluids and gases 2 times as large. |
+| Receiver Expansion | – | 10 | – | 5M FE | 45 s | Makes the receiver buffer for items, fluids and gases 2 times as large. |
 | Harmonic Drills | Interferometry | 20 | 1 Metallic | 10M FE | 75 s | Every extracted unit costs 20 % less energy. |
 | Parallel Extraction | Receiver Expansion, Harmonic Drills | 40 | 2 any | 20M FE | 2 min | 2 more extraction jobs at the same time. |
 | Precision Lance | Harmonic Drills | 45 | 1 Crystalline, 1 Metallic | 20M FE | 2 min | New method for ore: takes only 80 % of the deposit per unit; slower and costlier. |

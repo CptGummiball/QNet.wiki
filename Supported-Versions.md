@@ -1,7 +1,7 @@
 # Supported Versions
 
 There is **one file per Minecraft version and loader**. The file name says which:
-`qnet-<version>+mc<minecraft>-<loader>.jar`, for example `qnet-1.1.3+mc26.2-fabric.jar`. There is no file that claims an
+`qnet-<version>+mc<minecraft>-<loader>.jar`, for example `qnet-1.2.0+mc26.2-fabric.jar`. There is no file that claims an
 open range of versions.
 
 ## Which file do I need?
@@ -54,7 +54,7 @@ for that Minecraft version (yet).
 | Jade | yes | yes | yes | yes | yes |
 | CC: Tweaked | yes | yes | yes | yes | yes |
 | FTB Teams | yes | yes | yes | - | - |
-| FTB Chunks | - | yes | yes | - | - |
+| FTB Chunks | yes | yes | yes | - | - |
 | Open Parties and Claims | yes | yes | yes | yes | yes |
 | Fabric Permissions API (Fabric) | yes | yes | yes | yes | yes |
 | Applied Energistics 2 (NeoForge) | yes | - | yes | yes | yes |
@@ -62,12 +62,15 @@ for that Minecraft version (yet).
 | Tom's Simple Storage | yes | yes | yes | yes | yes |
 | Create (NeoForge) | yes | - | - | - | - |
 | Mekanism (NeoForge) | yes | - | - | - | - |
+| Ad Astra | yes | - | - | - | - |
+| Energized Power | yes | yes | yes | yes | yes |
 
 Notes:
 
 * On NeoForge 26.x, REI and AE2 are beta or alpha builds of those mods; on NeoForge 26.3, CC: Tweaked was tested with
   1.121.0 (1.120.3 does not start on that NeoForge version on its own) and Open Parties and Claims with 0.33.0.
 * FTB Teams and FTB Chunks on 1.21.11 need Architectury.
+* Ad Astra: QNet connects to it only on 1.21.1 (decided for 1.2.0); on the other versions it simply has no Ad Astra content.
 * Refined Storage and Tom's Simple Storage need no code of QNet: their external storage and inventory connector reach the
   QNet network through the Storage Interface.
 

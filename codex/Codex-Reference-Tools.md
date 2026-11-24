@@ -62,6 +62,18 @@ Show one layer at a time for large plants: the picture then holds only that laye
 - It does not project a plant that has formed. Break a block of the plant first if you want to rebuild it.
 - It does not check what the plant needs to run (fuel, a hatch tier, recipes); it only shows the structure.
 
+## Multimeter
+
+<p align="center"></p>
+
+The multimeter shows a QNet block's readings without opening its window. Right-click a block: its name and readings (state, energy, tanks, heat, upgrades, progress) appear beside the crosshair for 5 seconds, the same values as in the window and in Jade. On a plant any part will do, a wall block too. Click while sneaking to also get the readings in the chat, with the block's coordinates. Its display lights up while it measures.
+
+| | | | | |
+|---|---|---|---|---|
+|  | Glass Pane |  |  |
+| Copper Ingot | Redstone Dust | Copper Ingot | →  Multimeter |
+| Iron Ingot | <img src="images/items/copper_wire.png" width="32" alt=""> | Iron Ingot |  |
+
 ## Other tools
 
 - <img src="images/items/quanta_linker.png" width="20" alt=""> **Quanta Linker**: links storage, monitors and Rift blocks without a cable, see [The Quanta Linker](Codex-Getting-Started-Quanta-Linker).

@@ -15,5 +15,6 @@ Polymer Sheet is a component, tier 2. More on: Chemical Reactor
 | Out | How |
 |---|---|
 | Basic Circuit | Assembly |
+| Gas Dome Membrane | Crafting |
 | Industrial Frame | Assembly |
 | Reinforced Casing | Crafting |

@@ -18,6 +18,7 @@ Lead Ingot is part of QNet.
 
 | Out | How |
 |---|---|
+| Decontamination Station | Crafting |
 | Geiger Counter | Crafting |
 | Block of Lead | Crafting |
 | Lead Concrete | Crafting |

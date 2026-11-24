@@ -12,7 +12,7 @@ Every address has a kind of world that decides which materials are likely: Metal
 
 | Knowledge | How you get it | What it shows |
 |---|---|---|
-| Unknown |  | Noise. |
+| Unknown | – | Noise. |
 | Signature locked | Lock its signal (or probe it). | The exact address, the kind of world and the climate. You can dial it. |
 | Surveyed | Keep the rift open there for 600 ticks. | Where the deposits are and what they hold. You can start jobs. |
 | Analysed | Keep it open for 1,800 ticks. | The reserves and the type of every deposit. |

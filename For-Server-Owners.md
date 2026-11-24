@@ -37,7 +37,8 @@ blocks**. The `safety` section decides how far it goes:
 | `safety.entityDamageScale` | 1.0 | Scales the damage incidents do to players and mobs (0 = none). |
 
 Radiation of nuclear plants is on by default (`radiation.enabled`, `radiation.strengthScale`, `radiation.reachScale`)
-and always off in safe mode. Incidents are announced in advance in the controller window; the codex page
+and always off in safe mode. `radiation.persistentContamination` (off by default) makes meltdowns and radiation flashes
+leave a contaminated zone that does not fade by itself; the Decontamination Station cleans it. Incidents are announced in advance in the controller window; the codex page
 [Incidents](Codex-Energy-Incidents) explains each one.
 
 ## Switching parts off
@@ -75,8 +76,8 @@ Natural gas fields exist in the dimensions listed in `terrain.naturalGasDimensio
 ## Performance
 
 QNet spreads its work over ticks and loads no chunks on its own. Its own cost was measured on a dedicated server with 32
-formed plants, 10 machines and a working Rift complex: about 0.6 to 0.8 ms per tick (95th percentile) on Fabric and on
-NeoForge. The `perf` section limits the size of plants and how often open windows are updated; the `storage` and
+formed plants, 10 machines and a working Rift complex: about 1 ms per tick (95th percentile: 0.97 ms on Minecraft 1.21.1,
+1.08 to 1.23 ms on 26.3 and 1.21.11) on Fabric and on NeoForge. The `perf` section limits the size of plants and how often open windows are updated; the `storage` and
 `logic` sections limit how much the external storage interfaces and machine interfaces read per tick.
 
 ## The test world

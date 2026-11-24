@@ -20,6 +20,7 @@ Basic Circuit is a component, tier 2. More on: Tiers and Components, Machine Int
 | Bulk Tank Controller | Crafting |
 | Capacitor Bank Controller | Crafting |
 | Centrifuge Cascade Controller | Crafting |
+| Decontamination Station | Crafting |
 | Energy Input Hatch (Tier 3) | Crafting |
 | Energy Input Hatch (Tier 4) | Crafting |
 | Foundry Controller | Crafting |
@@ -28,6 +29,7 @@ Basic Circuit is a component, tier 2. More on: Tiers and Components, Machine Int
 | Gas Turbine Controller | Crafting |
 | Geiger Counter | Crafting |
 | Grid Monitor | Crafting |
+| Grid Monitor Wall | Crafting |
 | Harvest Bridge Drive | Crafting |
 | Heat Exchanger | Crafting |
 | Industrial Centrifuge | Crafting |
@@ -42,5 +44,3 @@ Basic Circuit is a component, tier 2. More on: Tiers and Components, Machine Int
 | Robot Arm Station | Crafting |
 | Soldering Station | Crafting |
 | Storage Controller | Crafting |
-| Storage Interface | Crafting |
-| Storage Access Terminal | Crafting |

@@ -26,11 +26,11 @@ Put plants into the two input slots and give the machine energy. One run takes t
 
 | In | Out | E/t | Ticks |
 |---|---|---|---|
-| 2 × any Crops | Plant Fiber, 100 mB Bio Slurry | 30 | 100 |
+| 2 × any Wheat Crops | Plant Fiber, 100 mB Bio Slurry | 30 | 100 |
 | 4 × Plant Fiber, Bone Meal | 4 × Bio Fertilizer | 30 | 120 |
 | 2 × Kelp | Plant Fiber, 100 mB Bio Slurry | 30 | 60 |
-| 4 × any Leaves | Plant Fiber, 50 mB Bio Slurry | 30 | 80 |
-| any Saplings | Plant Fiber, 100 mB Bio Slurry | 30 | 80 |
+| 4 × any Oak Leaves | Plant Fiber, 50 mB Bio Slurry | 30 | 80 |
+| any Oak Sapling | Plant Fiber, 100 mB Bio Slurry | 30 | 80 |
 | 4 × any Wheat Seeds | 100 mB Plant Oil | 30 | 80 |
 
 The recipes use tags, so plants from other mods work too, as long as they carry `c:seeds`, `c:crops`, `minecraft:leaves` or `minecraft:saplings`.

@@ -56,25 +56,25 @@ Four pieces: <img src="images/items/radiation_hood.png" width="20" alt=""> **Rad
 
 | | | | | |
 |---|---|---|---|---|
-| <img src="images/items/lead_ingot.png" width="32" alt=""> | Wool | <img src="images/items/lead_ingot.png" width="32" alt=""> |  |
-| Wool | <img src="images/items/shielded_sight_glass.png" width="32" alt=""> | Wool | → <img src="images/items/radiation_hood.png" width="32" alt=""> Radiation Suit Hood |
+| <img src="images/items/lead_ingot.png" width="32" alt=""> | White Wool | <img src="images/items/lead_ingot.png" width="32" alt=""> |  |
+| White Wool | <img src="images/items/shielded_sight_glass.png" width="32" alt=""> | White Wool | → <img src="images/items/radiation_hood.png" width="32" alt=""> Radiation Suit Hood |
 
 | | | | | |
 |---|---|---|---|---|
-| Wool |  | Wool |  |
-| <img src="images/items/lead_ingot.png" width="32" alt=""> | Wool | <img src="images/items/lead_ingot.png" width="32" alt=""> | → <img src="images/items/radiation_jacket.png" width="32" alt=""> Radiation Suit Jacket |
-| Wool | <img src="images/items/lead_ingot.png" width="32" alt=""> | Wool |  |
+| White Wool |  | White Wool |  |
+| <img src="images/items/lead_ingot.png" width="32" alt=""> | White Wool | <img src="images/items/lead_ingot.png" width="32" alt=""> | → <img src="images/items/radiation_jacket.png" width="32" alt=""> Radiation Suit Jacket |
+| White Wool | <img src="images/items/lead_ingot.png" width="32" alt=""> | White Wool |  |
 
 | | | | | |
 |---|---|---|---|---|
-| Wool | <img src="images/items/lead_ingot.png" width="32" alt=""> | Wool |  |
+| White Wool | <img src="images/items/lead_ingot.png" width="32" alt=""> | White Wool |  |
 | <img src="images/items/lead_ingot.png" width="32" alt=""> |  | <img src="images/items/lead_ingot.png" width="32" alt=""> | → <img src="images/items/radiation_trousers.png" width="32" alt=""> Radiation Suit Trousers |
-| Wool |  | Wool |  |
+| White Wool |  | White Wool |  |
 
 | | | | | |
 |---|---|---|---|---|
 | <img src="images/items/lead_ingot.png" width="32" alt=""> |  | <img src="images/items/lead_ingot.png" width="32" alt=""> |  |
-| Wool |  | Wool | → <img src="images/items/radiation_boots.png" width="32" alt=""> Radiation Suit Boots |
+| White Wool |  | White Wool | → <img src="images/items/radiation_boots.png" width="32" alt=""> Radiation Suit Boots |
 
 ## The Geiger counter
 
@@ -98,6 +98,10 @@ Hold the Geiger counter in either hand. Once per second the action bar shows wha
 |  | <img src="images/items/copper_wire.png" width="32" alt=""> |  |  |
 | <img src="images/items/steel_plate.png" width="32" alt=""> | <img src="images/items/basic_circuit.png" width="32" alt=""> | <img src="images/items/steel_plate.png" width="32" alt=""> | → <img src="images/items/geiger_counter.png" width="32" alt=""> Geiger Counter |
 | <img src="images/items/steel_plate.png" width="32" alt=""> | <img src="images/items/lead_ingot.png" width="32" alt=""> | <img src="images/items/steel_plate.png" width="32" alt=""> |  |
+
+## Lasting contamination
+
+A server can make incidents leave a contaminated zone that does not fade by itself (`radiation.persistentContamination` (default false), off by default). The Decontamination Station cleans it: see [Decontamination](Codex-Energy-Decontamination).
 
 ## Carried waste
 
